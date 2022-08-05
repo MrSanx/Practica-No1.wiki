@@ -1,1 +1,1 @@
-Welcome to the Practica-No1 wiki!
+Wiki de la practica No1 del laboratorio de Circuitos y Electronica.
