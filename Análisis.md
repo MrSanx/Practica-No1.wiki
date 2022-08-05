@@ -1,3 +1,3 @@
 # Tabla de resultados
 
-# Discución
+# Discusión
